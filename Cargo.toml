@@ -1,0 +1,19 @@
+[workspace]
+members = [
+    "crates/c7z",
+    "crates/p7z",
+]
+resolver = "3"
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+sevenz-rust2 = "0.27"
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1
